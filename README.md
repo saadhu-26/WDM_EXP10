@@ -1,6 +1,8 @@
-### EX10 [PROJECT] Sentimental Analysis on Any Dataset Using Rapidminer
-### DATE: 
-### AIM: To create a project for Sentimental Analysis on Any Dataset a Using Rapidminer
+## EX10 [PROJECT] Sentimental Analysis on Any Dataset Using Rapidminer
+
+### AIM: 
+To create a project for Sentimental Analysis on Any Dataset a Using Rapidminer
+
 ### Description: 
 <div align = "justify">
 
@@ -27,4 +29,18 @@
 
 ### Output:
 
+<img width="1066" height="553" alt="image" src="https://github.com/user-attachments/assets/095773aa-e4d9-4efb-9047-a879a3465024" />
+
+
+<img width="1021" height="456" alt="image" src="https://github.com/user-attachments/assets/083b4b1c-fd66-4400-906a-12ff73315c73" />
+
+
+<img width="1100" height="568" alt="image" src="https://github.com/user-attachments/assets/bff9167b-9298-4ce6-b09b-2df19fa0a847" />
+
+
+<img width="1103" height="449" alt="image" src="https://github.com/user-attachments/assets/ff5a9335-41f0-4bfe-8697-4bbf46d32237" />
+
+
 ### Result:
+The Sentiment Analysis project was successfully implemented using RapidMiner with the Naive Bayes algorithm.
+The model achieved an accuracy of 49.17%, and the results were evaluated using a confusion matrix.
